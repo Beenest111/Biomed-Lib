@@ -1,0 +1,6 @@
+{
+  "name": "BioMed Academy",
+  "description": "An interactive learning and laboratory simulation platform for biomedical engineering, sensors, clinical applications, and career opportunities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
